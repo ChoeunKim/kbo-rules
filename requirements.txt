@@ -1,0 +1,8 @@
+# requirements.txt
+pinecone>=3.0.0
+boto3>=1.26.0  # AWS SDK (Lambda 환경에 기본 포함되나 명시)
+transformers  # 임베딩 모델 로드에 필요
+torch
+sentence-transformers # 임베딩 모델 로드에 필요
+openai>=1.0.0  # (선택 사항: LLM으로 GPT-4o 등을 사용할 경우)
+python-dotenv

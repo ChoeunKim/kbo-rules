@@ -1,0 +1,11 @@
+# Python venv
+venv/
+.venv/
+
+# env files (절대 올리면 안 되는 것들)
+.env
+kbo-rag-chatbot/.env
+
+# Python cache
+__pycache__/
+*.pyc
